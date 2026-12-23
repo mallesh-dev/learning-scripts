@@ -1,5 +1,5 @@
 #!/bin/bash
-PERSON1=LIKITHA
+PERSON1=RAMU
 PERSON2=MALLESH
 
 echo "$PERSON1 : Hello $PERSON2, How are you?"
